@@ -4,8 +4,8 @@ import { themes as prismThemes } from 'prism-react-renderer';
 
 const config: Config = {
   title: 'AlphaApollo',
-  tagline: 'RL training framework for LLMs with tooling and agent systems',
-  favicon: 'img/TMLR.ico',
+  tagline: 'Deep agentic reasoning for math, software, biology, and robotics.',
+  favicon: 'img/brand/red-a-logo.svg',
 
   future: {
     v4: true, 
@@ -65,7 +65,7 @@ const config: Config = {
       title: 'AlphaApollo',
       logo: {
         alt: 'AlphaApollo Logo',
-        src: 'img/TMLR.png',
+        src: 'img/brand/red-a-logo.svg',
       },
       items: [
         { href: 'https://github.com/tmlr-group/AlphaApollo/blob/72dbffb57691400cc32deb69c01210b500a4121a/examples/README.md', label: 'Examples', position: 'left' },
