@@ -1,0 +1,21 @@
+{
+  "input_archive": "alpha-three-websites.zip",
+  "input_html": "alphaapollo-website.html",
+  "input_html_sha256": "55ae4836ca6aaff2b21d4ca97d7c2cb35afd4e29189622aeef5e2796a16f696d",
+  "pr_head": "edbc1b5f79118749e1def257a6bdefcb08dc2a63",
+  "images": [
+    {
+      "file": "static/img/optimized/figure-1.webp",
+      "sha256": "c9fddde210ba77d3a6554b6648ef7a0366786ac923a4b02db2e9e1efcc204b17"
+    }
+  ],
+  "native_results": {
+    "implementation": "Inline HTML/SVG, preserving the original four-panel figure structure",
+    "data": "results-data.json",
+    "extractor": "scripts/extract-homepage-results.cjs",
+    "source_revision": "72dbffb57691400cc32deb69c01210b500a4121a",
+    "bars": 90,
+    "sample_sd_error_bars": 21,
+    "original_images": "Retained as source evidence and for the historical page; the optimized result figure no longer embeds a raster."
+  }
+}
