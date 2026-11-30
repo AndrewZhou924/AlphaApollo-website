@@ -1,0 +1,537 @@
+{
+  "revision": "72dbffb57691400cc32deb69c01210b500a4121a",
+  "sources": {
+    "math": {
+      "path": "docs/domains/math/results.md",
+      "sha256": "22133459c8dc75f86a3036c7b5f48730b473554790fa452afd950c918606f014",
+      "url": "https://github.com/tmlr-group/AlphaApollo/blob/72dbffb57691400cc32deb69c01210b500a4121a/docs/domains/math/results.md"
+    },
+    "software": {
+      "path": "docs/domains/software/results.md",
+      "sha256": "2684a6c935dc410f7a87f5b6872f0da96ab956cabf4cabc75d1748d12b14a8a0",
+      "url": "https://github.com/tmlr-group/AlphaApollo/blob/72dbffb57691400cc32deb69c01210b500a4121a/docs/domains/software/results.md"
+    },
+    "bio": {
+      "path": "docs/domains/bio/results.md",
+      "sha256": "2db1ab4396cb109839682ed31a548588500a4b11e194fb96dffc8514a2b18fc5",
+      "url": "https://github.com/tmlr-group/AlphaApollo/blob/72dbffb57691400cc32deb69c01210b500a4121a/docs/domains/bio/results.md"
+    },
+    "robotics": {
+      "path": "docs/domains/robotics/results.md",
+      "sha256": "defe7519af7955df577db1c1a005bc8d4814db189b130ae1696b0d85aa4730c3",
+      "url": "https://github.com/tmlr-group/AlphaApollo/blob/72dbffb57691400cc32deb69c01210b500a4121a/docs/domains/robotics/results.md"
+    }
+  },
+  "math": {
+    "categories": [
+      "AHC008",
+      "AHC011",
+      "AHC015",
+      "AHC016",
+      "AHC024",
+      "AHC025",
+      "AHC026",
+      "AHC027",
+      "AHC039",
+      "AHC046",
+      "Mean"
+    ],
+    "series": [
+      {
+        "label": "Direct",
+        "sourceMethod": "Direct",
+        "sourceLines": [
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          43
+        ],
+        "color": "#cbd5e1",
+        "values": [
+          {
+            "mean": 1115
+          },
+          {
+            "mean": 1212
+          },
+          {
+            "mean": 1529
+          },
+          {
+            "mean": 1241
+          },
+          {
+            "mean": 949
+          },
+          {
+            "mean": 790
+          },
+          {
+            "mean": 1459
+          },
+          {
+            "mean": 575
+          },
+          {
+            "mean": 1809
+          },
+          {
+            "mean": 1119
+          },
+          {
+            "mean": 1179.8
+          }
+        ]
+      },
+      {
+        "label": "Pi Coding Agent",
+        "sourceMethod": "Pi",
+        "sourceLines": [
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          43
+        ],
+        "color": "#64748b",
+        "values": [
+          {
+            "mean": 1193
+          },
+          {
+            "mean": 1818
+          },
+          {
+            "mean": 1867
+          },
+          {
+            "mean": 1602
+          },
+          {
+            "mean": 717
+          },
+          {
+            "mean": 1445
+          },
+          {
+            "mean": 1767
+          },
+          {
+            "mean": 1442
+          },
+          {
+            "mean": 2641
+          },
+          {
+            "mean": 2251
+          },
+          {
+            "mean": 1674.3
+          }
+        ]
+      },
+      {
+        "label": "Apollo + Pi",
+        "sourceMethod": "Apollo + Pi",
+        "sourceLines": [
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          43
+        ],
+        "color": "#8c1830",
+        "values": [
+          {
+            "mean": 1275
+          },
+          {
+            "mean": 1522
+          },
+          {
+            "mean": 1973
+          },
+          {
+            "mean": 2074
+          },
+          {
+            "mean": 1312
+          },
+          {
+            "mean": 1454
+          },
+          {
+            "mean": 2601
+          },
+          {
+            "mean": 1582
+          },
+          {
+            "mean": 2831
+          },
+          {
+            "mean": 2443
+          },
+          {
+            "mean": 1906.7
+          }
+        ]
+      }
+    ]
+  },
+  "software": {
+    "categories": [
+      "RMSNorm\nH2048",
+      "GEMM\nN128 K2048",
+      "GQA Paged\nDecoding",
+      "Mean"
+    ],
+    "series": [
+      {
+        "label": "Direct",
+        "sourceMethod": "Direct",
+        "sourceLine": 24,
+        "color": "#cbd5e1",
+        "values": [
+          {
+            "mean": 1.194,
+            "sd": 0.016,
+            "best": 1.21
+          },
+          {
+            "mean": 0.683,
+            "sd": 0.065,
+            "best": 0.726
+          },
+          {
+            "mean": 1.15,
+            "sd": 0.066,
+            "best": 1.198
+          },
+          {
+            "mean": 1.009,
+            "best": 1.045
+          }
+        ],
+        "summarySourceLine": 34
+      },
+      {
+        "label": "Pi Coding Agent",
+        "sourceMethod": "Pi",
+        "sourceLine": 25,
+        "color": "#64748b",
+        "values": [
+          {
+            "mean": 1.222,
+            "sd": 0.003,
+            "best": 1.226
+          },
+          {
+            "mean": 0.822,
+            "sd": 0.044,
+            "best": 0.855
+          },
+          {
+            "mean": 1.122,
+            "sd": 0.071,
+            "best": 1.195
+          },
+          {
+            "mean": 1.056,
+            "best": 1.092
+          }
+        ],
+        "summarySourceLine": 34
+      },
+      {
+        "label": "AlphaApollo",
+        "sourceMethod": "Apollo",
+        "sourceLine": 26,
+        "color": "#8c1830",
+        "values": [
+          {
+            "mean": 1.241,
+            "sd": 0.026,
+            "best": 1.264
+          },
+          {
+            "mean": 1.07,
+            "sd": 0.056,
+            "best": 1.129
+          },
+          {
+            "mean": 1.291,
+            "sd": 0.013,
+            "best": 1.303
+          },
+          {
+            "mean": 1.201,
+            "best": 1.232
+          }
+        ],
+        "summarySourceLine": 34
+      }
+    ]
+  },
+  "bio": {
+    "categories": [
+      "K562",
+      "RPE1",
+      "HepG2",
+      "Jurkat",
+      "Mean"
+    ],
+    "series": [
+      {
+        "label": "Pi + Qwen",
+        "sourceMethod": "Pi + Qwen",
+        "sourceLine": 24,
+        "color": "#cbd5e1",
+        "summary": "Equal-weight mean of the four reported cell-line means; no pooled error bar.",
+        "values": [
+          {
+            "mean": 10.49,
+            "sd": 2.3
+          },
+          {
+            "mean": 7.49,
+            "sd": 2.63
+          },
+          {
+            "mean": 11.72,
+            "sd": 0.73
+          },
+          {
+            "mean": 7.28,
+            "sd": 0.53
+          },
+          {
+            "mean": 9.245000000000001
+          }
+        ]
+      },
+      {
+        "label": "Virtual Cell (STATE-only)",
+        "sourceMethod": "Virtual Cell (STATE-only)",
+        "sourceLine": 22,
+        "color": "#64748b",
+        "summary": "Equal-weight mean of the four reported cell-line means; no pooled error bar.",
+        "values": [
+          {
+            "mean": 33.04,
+            "sd": 5.45
+          },
+          {
+            "mean": 33.77,
+            "sd": 0.76
+          },
+          {
+            "mean": 34.07,
+            "sd": 3.57
+          },
+          {
+            "mean": 28.53,
+            "sd": 1.32
+          },
+          {
+            "mean": 32.3525
+          }
+        ]
+      },
+      {
+        "label": "AlphaApollo (DB-on)",
+        "sourceMethod": "AlphaApollo (DB-on)",
+        "sourceLine": 25,
+        "color": "#8c1830",
+        "summary": "Equal-weight mean of the four reported cell-line means; no pooled error bar.",
+        "values": [
+          {
+            "mean": 37.03,
+            "sd": 3.96
+          },
+          {
+            "mean": 39.79,
+            "sd": 4.06
+          },
+          {
+            "mean": 40.66,
+            "sd": 3.62
+          },
+          {
+            "mean": 35.29,
+            "sd": 2
+          },
+          {
+            "mean": 38.192499999999995
+          }
+        ]
+      }
+    ]
+  },
+  "robotics": {
+    "categories": [
+      "Arrange Largest\nNumber (T3)",
+      "Classify\nObjects (T5)",
+      "Build\nTower (T6)",
+      "Fold\nClothes (T8)",
+      "Cover\nBlocks (T10)",
+      "5-Task\nMean"
+    ],
+    "series": [
+      {
+        "label": "Direct VLA (replan=10)",
+        "sourceMethod": "Direct VLA (replan=10)",
+        "sourceLine": 89,
+        "summarySourceLine": 42,
+        "color": "#cbd5e1",
+        "values": [
+          {
+            "mean": 10
+          },
+          {
+            "mean": 30
+          },
+          {
+            "mean": 50
+          },
+          {
+            "mean": 50
+          },
+          {
+            "mean": 0
+          },
+          {
+            "mean": 28
+          }
+        ]
+      },
+      {
+        "label": "Vanilla Model",
+        "sourceMethod": "Vanilla Model",
+        "sourceLine": 90,
+        "summarySourceLine": 43,
+        "color": "#94a3b8",
+        "values": [
+          {
+            "mean": 40
+          },
+          {
+            "mean": 10
+          },
+          {
+            "mean": 10
+          },
+          {
+            "mean": 10
+          },
+          {
+            "mean": 50
+          },
+          {
+            "mean": 24
+          }
+        ]
+      },
+      {
+        "label": "Pi Coding Agent",
+        "sourceMethod": "Pi Coding Agent",
+        "sourceLine": 91,
+        "summarySourceLine": 44,
+        "color": "#64748b",
+        "values": [
+          {
+            "mean": 20
+          },
+          {
+            "mean": 40
+          },
+          {
+            "mean": 0
+          },
+          {
+            "mean": 10
+          },
+          {
+            "mean": 80
+          },
+          {
+            "mean": 30
+          }
+        ]
+      },
+      {
+        "label": "AlphaApollo (no skills/workflow)",
+        "sourceMethod": "AlphaApollo (w/o skills & workflow)",
+        "sourceLine": 92,
+        "summarySourceLine": 45,
+        "color": "#c87581",
+        "values": [
+          {
+            "mean": 40
+          },
+          {
+            "mean": 50
+          },
+          {
+            "mean": 0
+          },
+          {
+            "mean": 90
+          },
+          {
+            "mean": 90
+          },
+          {
+            "mean": 54
+          }
+        ]
+      },
+      {
+        "label": "AlphaApollo",
+        "sourceMethod": "AlphaApollo",
+        "sourceLine": 93,
+        "summarySourceLine": 46,
+        "color": "#8c1830",
+        "values": [
+          {
+            "mean": 60
+          },
+          {
+            "mean": 60
+          },
+          {
+            "mean": 20
+          },
+          {
+            "mean": 60
+          },
+          {
+            "mean": 90
+          },
+          {
+            "mean": 58
+          }
+        ]
+      }
+    ]
+  }
+}
