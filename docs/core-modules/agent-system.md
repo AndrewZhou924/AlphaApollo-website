@@ -3,6 +3,12 @@ sidebar_label: "Agent System"
 sidebar_position: 1
 ---
 
+:::note Archived website guide
+This page describes an earlier release. For current installation, APIs and examples, use the [release documentation](https://github.com/tmlr-group/AlphaApollo/blob/72dbffb57691400cc32deb69c01210b500a4121a/docs/README.md).
+:::
+
+
+
 # Agent System
 
 AlphaApollo is built around an **environment-driven, multi-turn agentic reasoning system** that follows the Gym-style interface pattern. At its core, a language model interacts with a structured environment over multiple turns: at each step the model produces an action (potentially including tool calls), the environment executes it, returns an observation, and the loop continues until the problem is solved or a budget is exhausted.

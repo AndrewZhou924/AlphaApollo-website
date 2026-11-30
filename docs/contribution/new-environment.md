@@ -3,6 +3,12 @@ sidebar_label: "Adding a New Environment"
 sidebar_position: 3
 ---
 
+:::note Archived website guide
+This page describes an earlier release. For current installation, APIs and examples, use the [release documentation](https://github.com/tmlr-group/AlphaApollo/blob/72dbffb57691400cc32deb69c01210b500a4121a/docs/README.md).
+:::
+
+
+
 # Adding a New Environment
 
 This guide explains how to extend AlphaApollo with a new task environment. A new environment lets you plug a completely different problem domain (e.g. code generation, scientific reasoning, game playing) into the existing training, evolution, and testing pipelines.

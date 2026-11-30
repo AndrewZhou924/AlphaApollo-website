@@ -6,6 +6,12 @@ sidebar_label: "RL Training"
 sidebar_position: 1
 ---
 
+:::note Archived website guide
+This page describes an earlier release. For current installation, APIs and examples, use the [release documentation](https://github.com/tmlr-group/AlphaApollo/blob/72dbffb57691400cc32deb69c01210b500a4121a/docs/README.md).
+:::
+
+
+
 # RL Training
 
 AlphaApollo integrates with [verl](https://github.com/volcengine/verl) (Versatile RL) for production-grade RL-based LLM post-training. It exposes PPO, GRPO, DAPO, and RLOO through a single unified entry point. This page covers each algorithm, the shared training architecture, and key configuration parameters.

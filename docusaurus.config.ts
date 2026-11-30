@@ -4,8 +4,8 @@ import { themes as prismThemes } from 'prism-react-renderer';
 
 const config: Config = {
   title: 'AlphaApollo',
-  tagline: 'RL training framework for LLMs with tooling and agent systems',
-  favicon: 'img/TMLR.ico',
+  tagline: 'Deep agentic reasoning for math, software, biology, and robotics.',
+  favicon: 'img/brand/red-a-logo.svg',
 
   future: {
     v4: true, 
@@ -65,20 +65,11 @@ const config: Config = {
       title: 'AlphaApollo',
       logo: {
         alt: 'AlphaApollo Logo',
-        src: 'img/TMLR.png',
+        src: 'img/brand/red-a-logo.svg',
       },
       items: [
-        {
-          type: 'dropdown',
-          label: 'Features',
-          position: 'left',
-          items: [
-            { to: '/multi-turn-agentic-reasoning', label: 'Agentic Reasoning' },
-            { to: '/multi-turn-agentic-learning', label: 'Agentic Learning' },
-            { to: '/multi-round-agentic-evolution', label: 'Agentic Evolution' },
-          ],
-        },
-        { to: '/docs/intro', label: 'Docs', position: 'left' },
+        { href: 'https://github.com/tmlr-group/AlphaApollo/blob/72dbffb57691400cc32deb69c01210b500a4121a/examples/README.md', label: 'Examples', position: 'left' },
+        { href: 'https://github.com/tmlr-group/AlphaApollo/blob/72dbffb57691400cc32deb69c01210b500a4121a/docs/README.md', label: 'Docs', position: 'left' },
         { href: 'https://github.com/tmlr-group/AlphaApollo', label: 'GitHub', position: 'right' },
       ],
     },

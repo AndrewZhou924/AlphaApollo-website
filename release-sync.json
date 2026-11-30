@@ -1,0 +1,9 @@
+{
+  "repository": "https://github.com/tmlr-group/AlphaApollo",
+  "commit": "72dbffb57691400cc32deb69c01210b500a4121a",
+  "readme_sha256": "9ccaec8fcf41989fd9674ba0a88fd103736637a015f4a312605884dbf381a1e2",
+  "assets": [
+    "docs/assets/results-overview.png",
+    "docs/assets/alphaapollo-architecture.svg"
+  ]
+}

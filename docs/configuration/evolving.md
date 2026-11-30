@@ -6,6 +6,12 @@ sidebar_label: "Evolving Config"
 sidebar_position: 4
 ---
 
+:::note Archived website guide
+This page describes an earlier release. For current installation, APIs and examples, use the [release documentation](https://github.com/tmlr-group/AlphaApollo/blob/72dbffb57691400cc32deb69c01210b500a4121a/docs/README.md).
+:::
+
+
+
 # Evolving Config
 
 This page documents configuration for the **Evolving Pipeline**. The Evolving Pipeline is AlphaApollo's inference-time self-improvement framework. It runs a policy–verifier loop across multiple rounds to iteratively refine solutions — without updating model weights.

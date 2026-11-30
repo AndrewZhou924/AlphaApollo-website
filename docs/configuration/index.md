@@ -5,6 +5,12 @@ description: How AlphaApollo uses Hydra for config management — entry points, 
 sidebar_position: 1
 ---
 
+:::note Archived website guide
+This page describes an earlier release. For current installation, APIs and examples, use the [release documentation](https://github.com/tmlr-group/AlphaApollo/blob/72dbffb57691400cc32deb69c01210b500a4121a/docs/README.md).
+:::
+
+
+
 # Configuration
 
 AlphaApollo uses [Hydra](https://hydra.cc/) as its configuration management framework. All training, generation, and evaluation entry points are driven by composable YAML config files with full support for CLI overrides.

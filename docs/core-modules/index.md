@@ -2,6 +2,12 @@
 sidebar_position: 3
 ---
 
+:::note Archived website guide
+This page describes an earlier release. For current installation, APIs and examples, use the [release documentation](https://github.com/tmlr-group/AlphaApollo/blob/72dbffb57691400cc32deb69c01210b500a4121a/docs/README.md).
+:::
+
+
+
 # Core Modules
 
 This section explains how the AlphaApollo system is built — the internal architecture, key abstractions, and how components interact at runtime.
