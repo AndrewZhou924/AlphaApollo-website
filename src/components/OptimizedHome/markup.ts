@@ -93,7 +93,7 @@ const markup = `<div class="read-progress" id="read-progress" aria-hidden="true"
             <button type="button" class="dnode" data-detail-pane="pane-bio"
               data-kicker="Biology · PerturbHD (150 tasks / cell line)"
               data-title="Virtual-cell perturbation — 35.29%–40.66% Recall@5%"
-              data-desc="Completed 150/150 tasks per cell line across 3 official test splits. Full-system DB-on result (frozen DB retrieval + STATE fusion); most advantage over STATE-only is already present in the fused initial ranking and does not isolate Pi's candidate-selection contribution."
+              data-desc="Completed 150/150 tasks per cell line across 3 official test splits. These scores compare the full DB-on workflow, including Pi candidate selection, frozen DB retrieval and STATE fusion, with STATE-only. Most of the advantage is already present in the fused initial ranking."
               data-meta="Cell lines: K562 · RPE1 · HepG2 · Jurkat (+3.99 to +6.76 pp vs. STATE-only)"
               data-href="https://github.com/tmlr-group/AlphaApollo/blob/72dbffb57691400cc32deb69c01210b500a4121a/docs/domains/bio/results.md" data-href-label="Biology report →">
               <span class="dnode-tag">Biology</span>
