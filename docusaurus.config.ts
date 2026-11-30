@@ -5,7 +5,7 @@ import { themes as prismThemes } from 'prism-react-renderer';
 const config: Config = {
   title: 'AlphaApollo',
   tagline: 'Deep agentic reasoning for math, software, biology, and robotics.',
-  favicon: 'img/brand/red-a-logo.svg',
+  favicon: 'img/brand/red-a-logo.png',
 
   future: {
     v4: true, 
