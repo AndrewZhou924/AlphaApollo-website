@@ -5,6 +5,12 @@ description: Set up AlphaApollo with Conda, install dependencies, and troublesho
 sidebar_position: 2
 ---
 
+:::note Archived website guide
+This page describes an earlier release. For current installation, APIs and examples, use the [release documentation](https://github.com/tmlr-group/AlphaApollo/blob/72dbffb57691400cc32deb69c01210b500a4121a/docs/README.md).
+:::
+
+
+
 # Installation
 
 This page covers environment setup, dependency installation, and common installation/runtime issues.

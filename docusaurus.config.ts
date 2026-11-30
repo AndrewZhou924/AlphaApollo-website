@@ -68,17 +68,8 @@ const config: Config = {
         src: 'img/TMLR.png',
       },
       items: [
-        {
-          type: 'dropdown',
-          label: 'Features',
-          position: 'left',
-          items: [
-            { to: '/multi-turn-agentic-reasoning', label: 'Agentic Reasoning' },
-            { to: '/multi-turn-agentic-learning', label: 'Agentic Learning' },
-            { to: '/multi-round-agentic-evolution', label: 'Agentic Evolution' },
-          ],
-        },
-        { to: '/docs/intro', label: 'Docs', position: 'left' },
+        { href: 'https://github.com/tmlr-group/AlphaApollo/blob/72dbffb57691400cc32deb69c01210b500a4121a/examples/README.md', label: 'Examples', position: 'left' },
+        { href: 'https://github.com/tmlr-group/AlphaApollo/blob/72dbffb57691400cc32deb69c01210b500a4121a/docs/README.md', label: 'Docs', position: 'left' },
         { href: 'https://github.com/tmlr-group/AlphaApollo', label: 'GitHub', position: 'right' },
       ],
     },

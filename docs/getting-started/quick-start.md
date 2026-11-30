@@ -5,6 +5,12 @@ description: Run AlphaApollo reasoning, learning, and evolution with either one-
 sidebar_position: 3
 ---
 
+:::note Archived website guide
+This page describes an earlier release. For current installation, APIs and examples, use the [release documentation](https://github.com/tmlr-group/AlphaApollo/blob/72dbffb57691400cc32deb69c01210b500a4121a/docs/README.md).
+:::
+
+
+
 # Quick Start
 
 This page maps the `examples/` scripts to copy-paste commands.

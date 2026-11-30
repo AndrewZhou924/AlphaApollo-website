@@ -3,6 +3,12 @@ sidebar_label: "Tools"
 sidebar_position: 4
 ---
 
+:::note Archived website guide
+This page describes an earlier release. For current installation, APIs and examples, use the [release documentation](https://github.com/tmlr-group/AlphaApollo/blob/72dbffb57691400cc32deb69c01210b500a4121a/docs/README.md).
+:::
+
+
+
 # Tools
 
 AlphaApollo includes an extensible tool system that allows models to execute actions in the real world — running code and retrieving knowledge. The tool framework is built around a **descriptor-based registration pattern**, and ships with three built-in tools: **Python Code** and **Local RAG**.

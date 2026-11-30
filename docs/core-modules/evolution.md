@@ -3,6 +3,12 @@ sidebar_label: "Self-Evolution"
 sidebar_position: 2
 ---
 
+:::note Archived website guide
+This page describes an earlier release. For current installation, APIs and examples, use the [release documentation](https://github.com/tmlr-group/AlphaApollo/blob/72dbffb57691400cc32deb69c01210b500a4121a/docs/README.md).
+:::
+
+
+
 # Self-Evolution
 
 AlphaApollo's **self-evolution** system enables iterative, multi-round problem solving where an agent progressively refines its solutions. In each evolution round, a *policy* model generates a candidate solution, a *summarizer* distills the trajectory, and one or more *verifiers* judge correctness. Results are stored in a shared memory, allowing subsequent rounds to learn from past attempts.

@@ -2,6 +2,12 @@
 sidebar_position: 1
 ---
 
+:::note Archived website guide
+This page describes an earlier release. For current installation, APIs and examples, use the [release documentation](https://github.com/tmlr-group/AlphaApollo/blob/72dbffb57691400cc32deb69c01210b500a4121a/docs/README.md).
+:::
+
+
+
 # Contribution Guide
 
 This section provides step-by-step guides for extending AlphaApollo with new components. Whether you want to add a new tool, plug in a new task domain, or implement a new training algorithm, these guides walk you through the full process.

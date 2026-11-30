@@ -6,6 +6,12 @@ sidebar_label: "RL Training Config"
 sidebar_position: 2
 ---
 
+:::note Archived website guide
+This page describes an earlier release. For current installation, APIs and examples, use the [release documentation](https://github.com/tmlr-group/AlphaApollo/blob/72dbffb57691400cc32deb69c01210b500a4121a/docs/README.md).
+:::
+
+
+
 # RL Training Config
 
 This page provides a detailed breakdown of the `ppo_trainer.yaml` configuration file used by `verl.trainer.main_ppo`. This single config drives PPO, GRPO, DAPO and other RL algorithm variants.
