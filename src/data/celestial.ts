@@ -149,7 +149,7 @@ export const diana: ProjectContent = {
     }
   ],
   "startTitle": "Quick start",
-  "startDescription": "Run OpenCode on three AIME 2026 tasks with Qwen3.5-27B. This is the finalized README onboarding example, not the full paper experiment.",
+  "startDescription": "Onboarding example: run OpenCode on three AIME 2026 tasks with Qwen3.5-27B.",
   "startDocs": "https://github.com/AndrewZhou924/AlphaDiana-dev/blob/5721533be9c1d66a2e37c6dadc99b0c6ce284c90/README.md",
   "setup": [
     {
