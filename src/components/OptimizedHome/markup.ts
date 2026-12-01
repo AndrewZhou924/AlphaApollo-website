@@ -3,9 +3,9 @@ import resultsChart from './resultsChart';
 const markup = `<div class="read-progress" id="read-progress" aria-hidden="true"></div>
   <div class="suite-bar">
     <div class="suite-bar-inner">
-      <div class="suite-brand">TMLR Group · Alpha research suite</div>
+      <div class="suite-brand">TMLR Group · The Alpha Systems</div>
       <div class="suite-links">
-        <a class="suite-link is-active" href="https://alphaapollo.org/" target="_blank" rel="noopener"><span class="dot dot-apollo"></span>AlphaApollo · Execute</a>
+        <a class="suite-link is-active" href="https://alphaapollo.org/" target="_blank" rel="noopener"><span class="dot dot-apollo"></span>AlphaApollo · Solve</a>
         <a class="suite-link " href="https://alphadiana.org/" target="_blank" rel="noopener"><span class="dot dot-diana"></span>AlphaDiana · Measure</a>
         <a class="suite-link " href="https://alphahebe.org/" target="_blank" rel="noopener"><span class="dot dot-hebe"></span>AlphaHebe · Optimize</a>
       </div>
@@ -28,7 +28,6 @@ const markup = `<div class="read-progress" id="read-progress" aria-hidden="true"
 
   <section class="hero" id="top">
     <div class="container hero-inner">
-      <div class="hero-eyebrow">Open research system · TMLR Group</div>
       <div class="hero-lockup"><svg class="hero-logo" viewBox="50 148 1155 930" aria-hidden="true" focusable="false"><image href="/img/brand/red-a-logo.svg" width="1254" height="1254" /></svg><span class="hero-wordmark">AlphaApollo</span></div>
       <h1 class="hero-title">Deep agentic reasoning for math, software, biology, and robotics.</h1>
       <p class="hero-abstract">
@@ -40,7 +39,7 @@ const markup = `<div class="read-progress" id="read-progress" aria-hidden="true"
         <a class="btn-secondary" href="https://github.com/tmlr-group/AlphaApollo" target="_blank" rel="noopener">GitHub</a>
         <a class="btn-secondary" href="https://github.com/tmlr-group/AlphaApollo/blob/72dbffb57691400cc32deb69c01210b500a4121a/docs/README.md" target="_blank" rel="noopener">Documentation</a>
       </div>
-      <div class="triad-bar" aria-label="Alpha research suite"><a class="triad-item is-active" href="https://alphaapollo.org/" target="_blank" rel="noopener"><div class="triad-top"><svg class="triad-logo" viewBox="50 148 1155 930" aria-hidden="true" focusable="false"><image href="/img/brand/red-a-logo.svg" width="1254" height="1254" /></svg><div><span class="triad-step">01 · Execute</span><strong class="triad-name">AlphaApollo</strong></div></div><span class="triad-desc">Deep agentic reasoning across domains</span></a><a class="triad-item" href="https://alphadiana.org/" target="_blank" rel="noopener"><div class="triad-top"><svg class="triad-logo" viewBox="198 168 905 890" aria-hidden="true" focusable="false"><image href="/img/brand/blue-arrow-logo.svg" width="1254" height="1254" /></svg><div><span class="triad-step">02 · Measure</span><strong class="triad-name">AlphaDiana</strong></div></div><span class="triad-desc">Verifiable benchmarking & trace analysis</span></a><a class="triad-item" href="https://alphahebe.org/" target="_blank" rel="noopener"><div class="triad-top"><svg class="triad-logo" viewBox="260 175 745 890" aria-hidden="true" focusable="false"><image href="/img/brand/green-h-logo.svg" width="1254" height="1254" /></svg><div><span class="triad-step">03 · Optimize</span><strong class="triad-name">AlphaHebe</strong></div></div><span class="triad-desc">Harness & model optimization from feedback</span></a></div>
+      <div class="triad-bar" aria-label="The Alpha Systems"><a class="triad-item is-active" href="https://alphaapollo.org/" target="_blank" rel="noopener"><div class="triad-top"><svg class="triad-logo" viewBox="50 148 1155 930" aria-hidden="true" focusable="false"><image href="/img/brand/red-a-logo.svg" width="1254" height="1254" /></svg><div><span class="triad-step">01 · Solve</span><strong class="triad-name">AlphaApollo</strong></div></div><span class="triad-desc">Deep agentic reasoning across domains</span></a><a class="triad-item" href="https://alphadiana.org/" target="_blank" rel="noopener"><div class="triad-top"><svg class="triad-logo" viewBox="198 168 905 890" aria-hidden="true" focusable="false"><image href="/img/brand/blue-arrow-logo.svg" width="1254" height="1254" /></svg><div><span class="triad-step">02 · Measure</span><strong class="triad-name">AlphaDiana</strong></div></div><span class="triad-desc">Verifiable benchmarking & trace analysis</span></a><a class="triad-item" href="https://alphahebe.org/" target="_blank" rel="noopener"><div class="triad-top"><svg class="triad-logo" viewBox="260 175 745 890" aria-hidden="true" focusable="false"><image href="/img/brand/green-h-logo.svg" width="1254" height="1254" /></svg><div><span class="triad-step">03 · Optimize</span><strong class="triad-name">AlphaHebe</strong></div></div><span class="triad-desc">Harness & model optimization from feedback</span></a></div>
     </div>
   </section>
 
@@ -398,7 +397,7 @@ python -m pip install -e &quot;.[cli]&quot;</code></pre>
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <div class="footer-suite"><span class="footer-label">Alpha research suite:</span><strong>AlphaApollo</strong><a href="https://alphadiana.org/" target="_blank" rel="noopener">AlphaDiana</a><a href="https://alphahebe.org/" target="_blank" rel="noopener">AlphaHebe</a></div>
+      <div class="footer-suite"><span class="footer-label">The Alpha Systems:</span><strong>AlphaApollo</strong><a href="https://alphadiana.org/" target="_blank" rel="noopener">AlphaDiana</a><a href="https://alphahebe.org/" target="_blank" rel="noopener">AlphaHebe</a></div>
       <div class="footer-links"><a href="https://github.com/tmlr-group/AlphaApollo" target="_blank" rel="noopener">GitHub</a><a href="https://github.com/tmlr-group/AlphaApollo/blob/72dbffb57691400cc32deb69c01210b500a4121a/docs/README.md" target="_blank" rel="noopener">Documentation</a><a href="https://arxiv.org/abs/2510.06261" target="_blank" rel="noopener">Paper</a><a href="#top">Back to top ↑</a></div>
     </div>
   </footer>
